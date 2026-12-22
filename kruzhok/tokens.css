@@ -1,0 +1,97 @@
+/* Дизайн-переменные кофейни «Кружок» */
+
+:root {
+  /* Синий, как ободок эмалированной кружки */
+  --accent: #1f45c2;
+  --accent-hover: #17348f;
+  --accent-on-dark: #a9bfff;
+
+  /* Фоны */
+  --bg: #ffffff;
+  --bg-alt: #edf3f9;
+  --bg-table: #a9cbeb;
+  --bg-dark: #24130d;
+  --bg-dark-card: #3a231a;
+  --bg-header: rgb(255 255 255 / 0.8);
+
+  /* Текст и линии */
+  --text: #24130d;
+  --text-muted: #6b574f;
+  --text-on-dark: #f7f1ec;
+  --text-muted-on-dark: #c0aca2;
+  --text-on-accent: #ffffff;
+  --line: #dbe4ed;
+  --line-strong: #8a7a73;
+
+  /* Состояния */
+  --success: #1b7a3d;
+  --warning: #8a5a00;
+  --error: #c02626;
+
+  /* Шрифты: подключить с Google Fonts, жирность 400 и 600 */
+  --font-body: "Onest", system-ui, sans-serif;
+  --font-display: "Unbounded", var(--font-body);
+
+  /* Размеры: плавно от телефона (375 px) до компьютера (1200 px) */
+  --size-giant: clamp(3.5rem, 2.364rem + 4.848vw, 6rem);
+  --size-h1: clamp(2.5rem, 1.364rem + 4.848vw, 5rem);
+  --size-h2: clamp(1.75rem, 1.295rem + 1.939vw, 2.75rem);
+  --size-h3: 1.25rem;
+  --size-lead: clamp(1.1875rem, 1.131rem + 0.242vw, 1.3125rem);
+  --size-body: 1.0625rem;
+  --size-small: 0.875rem;
+  --size-note: 0.75rem;
+
+  /* Межстрочные интервалы */
+  --leading-giant: 1.04;
+  --leading-h1: 1.06;
+  --leading-h2: 1.08;
+  --leading-h3: 1.15;
+  --leading-lead: 1.4;
+  --leading-body: 1.5;
+  --leading-small: 1.43;
+  --leading-note: 1.35;
+
+  /* Трекинг */
+  --tracking-giant: -0.04em;
+  --tracking-h1: -0.03em;
+  --tracking-h2: -0.02em;
+
+  /* Отступы */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 20px;
+  --space-5: 28px;
+  --space-6: 40px;
+  --space-7: 64px;
+  --space-8: 96px;
+  --space-9: 144px;
+  --section-y: clamp(5rem, 3.182rem + 7.758vw, 9rem);
+  --gutter: 20px;
+  --content: 1200px;
+  --content-hero: 1680px;
+  --text-width: 65ch;
+
+  /* Форма */
+  --radius-button: 999px;
+  --radius-card: 28px;
+  --radius-image: 20px;
+  --radius-input: 12px;
+  --button-height: 44px;
+  --header-height: 52px;
+
+  /* Движение */
+  --ease: cubic-bezier(0.25, 1, 0.5, 1);
+  --fast: 0.15s;
+  --base: 0.3s;
+  --slow: 0.6s;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --fast: 0s;
+    --base: 0s;
+    --slow: 0s;
+  }
+}
